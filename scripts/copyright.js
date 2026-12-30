@@ -5,3 +5,5 @@ function updateCurrentYear() {
     element.textContent = currentYear;
   });
 }
+
+updateCurrentYear();
